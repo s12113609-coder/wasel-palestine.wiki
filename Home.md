@@ -1,4 +1,3 @@
-Welcome to the wasel-palestine wiki!
 # Wasel Palestine – Documentation Wiki
 
 Smart Mobility & Checkpoint Intelligence Platform  
@@ -31,7 +30,6 @@ Smart Mobility & Checkpoint Intelligence Platform
 - [[System-Overview]]
 - [[Architecture]]
 - [[Database-Schema]]
-- [[API-Design]]
 - [[External-APIs]]
 - [[Testing-Strategy]]
 - [[Performance-Results]]

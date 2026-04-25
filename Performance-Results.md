@@ -8,7 +8,7 @@
 | Write-heavy | 26.41ms | 47.43ms | 27.05 req/s | 0.00% ✓ |
 | Mixed | 14.64ms | 37.43ms | 67.85 req/s | 0.00% ✓ |
 | Spike (200 VUs) | 12.22ms | 41.43ms | 809.88 req/s | 84.63%* |
-| Soak (24 min) | TBD | TBD | TBD | TBD |
+| Soak (24 min) | 25.21ms | 70.04ms | 26.84 req/s | 0.00% ✓ |
 
 *Spike error rate is expected — rate limiter (429) correctly protects the system under extreme load.
 
